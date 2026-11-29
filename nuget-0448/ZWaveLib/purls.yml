@@ -28,3 +28,4 @@
 - pkg:nuget/ZWaveLib@1.1.3
 - pkg:nuget/ZWaveLib@1.1.4
 - pkg:nuget/ZWaveLib@1.1.5
+- pkg:nuget/ZWaveLib@1.4.0
