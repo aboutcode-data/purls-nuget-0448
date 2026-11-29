@@ -4,3 +4,4 @@
 - pkg:nuget/Devity.NETCore.MailKit@2.2.0
 - pkg:nuget/Devity.NETCore.MailKit@2.2.1
 - pkg:nuget/Devity.NETCore.MailKit@2.2.2
+- pkg:nuget/Devity.NETCore.MailKit@2.4.0
