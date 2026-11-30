@@ -1,1 +1,2 @@
 - pkg:nuget/Themis.Inference.OpenVINO@2.0.3-preview
+- pkg:nuget/Themis.Inference.OpenVINO@4.8.0-preview
