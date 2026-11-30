@@ -1,6 +1,7 @@
 - pkg:nuget/DIR.Lib.IconBaker@10.0.3191%2Bbfa1ef1f26be75743ad02e10f5b49e0813c4d550
 - pkg:nuget/DIR.Lib.IconBaker@11.102.9981%2B2c0defd379f253b42a2affee754e87f65a224f96
 - pkg:nuget/DIR.Lib.IconBaker@11.104.10231%2Bc474999e0ed7f87cb4bf8342655423ef8502666b
+- pkg:nuget/DIR.Lib.IconBaker@11.107.10821%2B27b4aa9a926b6e96ec9c62edd7288ebd3c8ff921
 - pkg:nuget/DIR.Lib.IconBaker@11.11.3651%2Beddcb84a44414578038961180c72295907577fa9
 - pkg:nuget/DIR.Lib.IconBaker@11.14.3691%2Bfbf5c54144a8a19826abb1edccea8025ce01c234
 - pkg:nuget/DIR.Lib.IconBaker@11.15.3701%2Be8fd5e30c1f34c53d7eee0d5f23e03315799072f
