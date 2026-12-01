@@ -1,3 +1,10 @@
+- pkg:nuget/Soenneker.Libavif.Util@11.0.120
+- pkg:nuget/Soenneker.Libavif.Util@11.0.121
+- pkg:nuget/Soenneker.Libavif.Util@11.0.127
+- pkg:nuget/Soenneker.Libavif.Util@11.0.128
+- pkg:nuget/Soenneker.Libavif.Util@11.0.139
+- pkg:nuget/Soenneker.Libavif.Util@11.0.148
+- pkg:nuget/Soenneker.Libavif.Util@11.0.150
 - pkg:nuget/Soenneker.Libavif.Util@4.0.1
 - pkg:nuget/Soenneker.Libavif.Util@4.0.11
 - pkg:nuget/Soenneker.Libavif.Util@4.0.13
@@ -11,3 +18,6 @@
 - pkg:nuget/Soenneker.Libavif.Util@4.0.5
 - pkg:nuget/Soenneker.Libavif.Util@4.0.54
 - pkg:nuget/Soenneker.Libavif.Util@4.0.61
+- pkg:nuget/Soenneker.Libavif.Util@4.0.67
+- pkg:nuget/Soenneker.Libavif.Util@4.0.79
+- pkg:nuget/Soenneker.Libavif.Util@4.0.92
