@@ -1,4 +1,6 @@
 - pkg:nuget/OpenFTTH.Core@1.0.0
 - pkg:nuget/OpenFTTH.Core@1.0.1
+- pkg:nuget/OpenFTTH.Core@11.0.0
+- pkg:nuget/OpenFTTH.Core@11.1.0
 - pkg:nuget/OpenFTTH.Core@2.0.0
 - pkg:nuget/OpenFTTH.Core@3.0.0
