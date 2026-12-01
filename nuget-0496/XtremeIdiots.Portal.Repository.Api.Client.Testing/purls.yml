@@ -33,3 +33,5 @@
 - pkg:nuget/XtremeIdiots.Portal.Repository.Api.Client.Testing@4.2.8
 - pkg:nuget/XtremeIdiots.Portal.Repository.Api.Client.Testing@4.2.99
 - pkg:nuget/XtremeIdiots.Portal.Repository.Api.Client.Testing@5.0.10
+- pkg:nuget/XtremeIdiots.Portal.Repository.Api.Client.Testing@5.0.20
+- pkg:nuget/XtremeIdiots.Portal.Repository.Api.Client.Testing@5.0.21
