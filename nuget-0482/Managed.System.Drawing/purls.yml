@@ -116,3 +116,4 @@
 - pkg:nuget/Managed.System.Drawing@4.1.8-preview.12
 - pkg:nuget/Managed.System.Drawing@4.1.8-preview.16
 - pkg:nuget/Managed.System.Drawing@4.1.8-preview.7
+- pkg:nuget/Managed.System.Drawing@4.1.8.1
