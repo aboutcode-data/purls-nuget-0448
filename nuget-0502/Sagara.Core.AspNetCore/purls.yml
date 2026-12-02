@@ -78,3 +78,4 @@
 - pkg:nuget/Sagara.Core.AspNetCore@5.9.2
 - pkg:nuget/Sagara.Core.AspNetCore@5.9.9
 - pkg:nuget/Sagara.Core.AspNetCore@6.0.0-preview.17
+- pkg:nuget/Sagara.Core.AspNetCore@7.0.0-preview.4
