@@ -2,3 +2,5 @@
 - pkg:nuget/Serilog.Enrichers.GeneratedContext@1.0.0-beta
 - pkg:nuget/Serilog.Enrichers.GeneratedContext@1.0.0.1
 - pkg:nuget/Serilog.Enrichers.GeneratedContext@1.0.0.2
+- pkg:nuget/Serilog.Enrichers.GeneratedContext@2.0.0.1-beta
+- pkg:nuget/Serilog.Enrichers.GeneratedContext@2.0.0.2-beta
