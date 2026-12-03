@@ -1,3 +1,4 @@
+- pkg:nuget/LINGYUN.Abp.IdentityServer.Portal@10.7.0
 - pkg:nuget/LINGYUN.Abp.IdentityServer.Portal@7.2.1.1
 - pkg:nuget/LINGYUN.Abp.IdentityServer.Portal@7.2.2.1
 - pkg:nuget/LINGYUN.Abp.IdentityServer.Portal@7.2.2.2
