@@ -1,0 +1,3 @@
+- pkg:nuget/Axial.HttpClient@0.11.3
+- pkg:nuget/Axial.HttpClient@0.7.0
+- pkg:nuget/Axial.HttpClient@0.9.3
