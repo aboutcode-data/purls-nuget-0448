@@ -12,6 +12,10 @@
 - pkg:nuget/Soenneker.Stripe.Client@11.0.1593
 - pkg:nuget/Soenneker.Stripe.Client@11.0.1599
 - pkg:nuget/Soenneker.Stripe.Client@11.0.1609
+- pkg:nuget/Soenneker.Stripe.Client@11.0.1619
+- pkg:nuget/Soenneker.Stripe.Client@11.0.1622
+- pkg:nuget/Soenneker.Stripe.Client@11.0.1625
+- pkg:nuget/Soenneker.Stripe.Client@11.0.1627
 - pkg:nuget/Soenneker.Stripe.Client@2.1.1
 - pkg:nuget/Soenneker.Stripe.Client@2.1.10
 - pkg:nuget/Soenneker.Stripe.Client@2.1.11
