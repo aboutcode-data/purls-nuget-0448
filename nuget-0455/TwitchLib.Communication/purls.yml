@@ -24,4 +24,6 @@
 - pkg:nuget/TwitchLib.Communication@2.0.0-preview-d9bdf98197f77d62ae5d8774a3fef0c97ba71849
 - pkg:nuget/TwitchLib.Communication@2.0.1
 - pkg:nuget/TwitchLib.Communication@2.0.1-preview-26c20c5e6a3a4adbd67f68afd93fbd1181730b7f
+- pkg:nuget/TwitchLib.Communication@2.0.1-preview.23.517e9b86f16b8b5ccc10b765c6aecd54d8c74894
+- pkg:nuget/TwitchLib.Communication@2.0.1-preview.24.0811a876ba8a76d3022baa03084802ccad313d43
 - pkg:nuget/TwitchLib.Communication@3.0.5-CI-20190120-041915
