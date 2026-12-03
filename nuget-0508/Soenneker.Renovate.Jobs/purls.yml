@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.Renovate.Jobs@11.0.1983
 - pkg:nuget/Soenneker.Renovate.Jobs@11.0.1985
 - pkg:nuget/Soenneker.Renovate.Jobs@11.0.2000
+- pkg:nuget/Soenneker.Renovate.Jobs@11.0.2014
+- pkg:nuget/Soenneker.Renovate.Jobs@11.0.2015
+- pkg:nuget/Soenneker.Renovate.Jobs@11.0.2018
 - pkg:nuget/Soenneker.Renovate.Jobs@2.1.1
 - pkg:nuget/Soenneker.Renovate.Jobs@2.1.10
 - pkg:nuget/Soenneker.Renovate.Jobs@2.1.100
