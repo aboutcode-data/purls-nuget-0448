@@ -43,3 +43,5 @@
 - pkg:nuget/Hyperbee.Expressions@1.2.0-develop.250417163546
 - pkg:nuget/Hyperbee.Expressions@1.2.1
 - pkg:nuget/Hyperbee.Expressions@1.3.2
+- pkg:nuget/Hyperbee.Expressions@1.6.0
+- pkg:nuget/Hyperbee.Expressions@1.7.3
