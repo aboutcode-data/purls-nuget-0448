@@ -29,3 +29,6 @@
 - pkg:nuget/BarcodeLib.Barcode.SkiaSharp@8.1.2.10
 - pkg:nuget/BarcodeLib.Barcode.SkiaSharp@8.1.2.11
 - pkg:nuget/BarcodeLib.Barcode.SkiaSharp@8.1.2.2
+- pkg:nuget/BarcodeLib.Barcode.SkiaSharp@9.0.0.1
+- pkg:nuget/BarcodeLib.Barcode.SkiaSharp@9.0.0.3
+- pkg:nuget/BarcodeLib.Barcode.SkiaSharp@9.0.0.6
