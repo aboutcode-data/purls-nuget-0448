@@ -1,0 +1,4 @@
+- pkg:nuget/seqcli.win-arm64@2026.1.2653-dev-02653
+- pkg:nuget/seqcli.win-arm64@2026.1.2654
+- pkg:nuget/seqcli.win-arm64@2026.1.2660-dev-02660
+- pkg:nuget/seqcli.win-arm64@2026.2.2674
