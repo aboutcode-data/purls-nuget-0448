@@ -66,3 +66,4 @@
 - pkg:nuget/WeihanLi.Redis@1.9.0
 - pkg:nuget/WeihanLi.Redis@2.0.0
 - pkg:nuget/WeihanLi.Redis@2.0.0-preview-20250104-053505
+- pkg:nuget/WeihanLi.Redis@3.0.0
