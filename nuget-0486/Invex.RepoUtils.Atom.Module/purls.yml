@@ -27,3 +27,6 @@
 - pkg:nuget/Invex.RepoUtils.Atom.Module@1.8.0-rc.2
 - pkg:nuget/Invex.RepoUtils.Atom.Module@1.8.0-rc.4
 - pkg:nuget/Invex.RepoUtils.Atom.Module@1.9.0-rc.2
+- pkg:nuget/Invex.RepoUtils.Atom.Module@3.1.0
+- pkg:nuget/Invex.RepoUtils.Atom.Module@3.1.0-rc.12
+- pkg:nuget/Invex.RepoUtils.Atom.Module@3.1.0-rc.2
