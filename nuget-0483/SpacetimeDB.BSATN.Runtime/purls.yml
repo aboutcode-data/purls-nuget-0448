@@ -20,4 +20,5 @@
 - pkg:nuget/SpacetimeDB.BSATN.Runtime@1.5.0
 - pkg:nuget/SpacetimeDB.BSATN.Runtime@2.0.0-rc1
 - pkg:nuget/SpacetimeDB.BSATN.Runtime@2.16.0
+- pkg:nuget/SpacetimeDB.BSATN.Runtime@2.17.0
 - pkg:nuget/SpacetimeDB.BSATN.Runtime@2.4.1
