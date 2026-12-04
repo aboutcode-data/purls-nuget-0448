@@ -1,6 +1,9 @@
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow@11.0.148
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow@11.0.159
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow@11.0.160
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow@11.0.168
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow@11.0.172
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow@11.0.174
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow@4.0.101
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow@4.0.104
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow@4.0.108

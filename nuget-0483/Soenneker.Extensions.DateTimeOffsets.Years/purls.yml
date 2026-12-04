@@ -1,6 +1,9 @@
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@11.0.151
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@11.0.154
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@11.0.164
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@11.0.171
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@11.0.172
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@11.0.174
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@4.0.100
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@4.0.103
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Years@4.0.108
