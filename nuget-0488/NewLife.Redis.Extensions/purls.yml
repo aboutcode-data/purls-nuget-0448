@@ -131,3 +131,5 @@
 - pkg:nuget/NewLife.Redis.Extensions@6.4.2025.1113-beta0111
 - pkg:nuget/NewLife.Redis.Extensions@6.5.2026.713-beta0858
 - pkg:nuget/NewLife.Redis.Extensions@6.6.2026.1019-beta1511
+- pkg:nuget/NewLife.Redis.Extensions@7.0.2026.1201
+- pkg:nuget/NewLife.Redis.Extensions@7.0.2026.1201-beta0929
