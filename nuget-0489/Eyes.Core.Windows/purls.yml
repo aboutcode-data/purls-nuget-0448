@@ -10,3 +10,5 @@
 - pkg:nuget/Eyes.Core.Windows@4.73.3
 - pkg:nuget/Eyes.Core.Windows@4.78.0
 - pkg:nuget/Eyes.Core.Windows@4.79.1
+- pkg:nuget/Eyes.Core.Windows@4.80.0
+- pkg:nuget/Eyes.Core.Windows@4.80.1
