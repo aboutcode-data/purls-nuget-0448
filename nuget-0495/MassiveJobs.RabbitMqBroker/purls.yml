@@ -45,3 +45,4 @@
 - pkg:nuget/MassiveJobs.RabbitMqBroker@0.8.0
 - pkg:nuget/MassiveJobs.RabbitMqBroker@0.8.1
 - pkg:nuget/MassiveJobs.RabbitMqBroker@1.0.1
+- pkg:nuget/MassiveJobs.RabbitMqBroker@1.1.0
