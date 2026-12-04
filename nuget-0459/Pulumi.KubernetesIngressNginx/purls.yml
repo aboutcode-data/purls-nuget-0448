@@ -256,3 +256,6 @@
 - pkg:nuget/Pulumi.KubernetesIngressNginx@0.3.0-alpha.1795545973
 - pkg:nuget/Pulumi.KubernetesIngressNginx@0.3.0-alpha.1795634174
 - pkg:nuget/Pulumi.KubernetesIngressNginx@0.3.0-alpha.1795674634
+- pkg:nuget/Pulumi.KubernetesIngressNginx@0.3.0-alpha.1796303064
+- pkg:nuget/Pulumi.KubernetesIngressNginx@0.3.0-alpha.1796303287
+- pkg:nuget/Pulumi.KubernetesIngressNginx@0.3.0-alpha.1796352778
