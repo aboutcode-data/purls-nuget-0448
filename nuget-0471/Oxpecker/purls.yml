@@ -35,3 +35,4 @@
 - pkg:nuget/Oxpecker@1.4.0
 - pkg:nuget/Oxpecker@2.0.1
 - pkg:nuget/Oxpecker@2.1.0
+- pkg:nuget/Oxpecker@3.0.0-beta-5
