@@ -1,0 +1,4 @@
+- pkg:nuget/Compze.Tessaging.MicrosoftSql@0.1.0-alpha
+- pkg:nuget/Compze.Tessaging.MicrosoftSql@0.6.2-alpha
+- pkg:nuget/Compze.Tessaging.MicrosoftSql@0.7.1-alpha
+- pkg:nuget/Compze.Tessaging.MicrosoftSql@0.8.9-alpha
