@@ -4,6 +4,11 @@
 - pkg:nuget/OBaseDriveUpdate@26.10.31
 - pkg:nuget/OBaseDriveUpdate@26.10.35
 - pkg:nuget/OBaseDriveUpdate@26.11.1
+- pkg:nuget/OBaseDriveUpdate@26.11.16
+- pkg:nuget/OBaseDriveUpdate@26.11.19
+- pkg:nuget/OBaseDriveUpdate@26.11.20
+- pkg:nuget/OBaseDriveUpdate@26.11.30
+- pkg:nuget/OBaseDriveUpdate@26.12.1
 - pkg:nuget/OBaseDriveUpdate@26.8.27
 - pkg:nuget/OBaseDriveUpdate@26.8.28
 - pkg:nuget/OBaseDriveUpdate@26.9.11
