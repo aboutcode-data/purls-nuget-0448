@@ -32,3 +32,4 @@
 - pkg:nuget/TUnit.FsCheck@1.81.16
 - pkg:nuget/TUnit.FsCheck@1.88.3
 - pkg:nuget/TUnit.FsCheck@1.90.1
+- pkg:nuget/TUnit.FsCheck@1.90.3
