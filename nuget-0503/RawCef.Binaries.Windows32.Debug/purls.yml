@@ -21,4 +21,5 @@
 - pkg:nuget/RawCef.Binaries.Windows32.Debug@1000.0.0-cef.158.0.3.ci.44912465104
 - pkg:nuget/RawCef.Binaries.Windows32.Debug@1000.0.0-cef.158.0.6.ci.45657192918
 - pkg:nuget/RawCef.Binaries.Windows32.Debug@1000.0.0-cef.158.0.6.ci.45857688733
+- pkg:nuget/RawCef.Binaries.Windows32.Debug@1000.0.0-cef.158.0.6.ci.47047899479
 - pkg:nuget/RawCef.Binaries.Windows32.Debug@151.3.14
