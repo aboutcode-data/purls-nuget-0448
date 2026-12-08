@@ -17,3 +17,5 @@
 - pkg:nuget/inLogic.TimeTableDLL.Net5@2026.1.9.4
 - pkg:nuget/inLogic.TimeTableDLL.Net5@2026.11.17.2
 - pkg:nuget/inLogic.TimeTableDLL.Net5@2026.11.17.3
+- pkg:nuget/inLogic.TimeTableDLL.Net5@2026.12.7.3
+- pkg:nuget/inLogic.TimeTableDLL.Net5@2026.12.7.4
