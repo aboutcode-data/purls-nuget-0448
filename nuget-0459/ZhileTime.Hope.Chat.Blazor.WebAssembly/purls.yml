@@ -1,5 +1,6 @@
 - pkg:nuget/ZhileTime.Hope.Chat.Blazor.WebAssembly@10.0.0
 - pkg:nuget/ZhileTime.Hope.Chat.Blazor.WebAssembly@12.0.0
+- pkg:nuget/ZhileTime.Hope.Chat.Blazor.WebAssembly@14.0.0
 - pkg:nuget/ZhileTime.Hope.Chat.Blazor.WebAssembly@4.0.1
 - pkg:nuget/ZhileTime.Hope.Chat.Blazor.WebAssembly@4.1.0
 - pkg:nuget/ZhileTime.Hope.Chat.Blazor.WebAssembly@4.1.2
