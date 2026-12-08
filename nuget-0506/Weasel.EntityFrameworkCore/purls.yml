@@ -2,6 +2,7 @@
 - pkg:nuget/Weasel.EntityFrameworkCore@10.0.0-alpha.12
 - pkg:nuget/Weasel.EntityFrameworkCore@10.0.0-alpha.3
 - pkg:nuget/Weasel.EntityFrameworkCore@10.0.0-alpha.4
+- pkg:nuget/Weasel.EntityFrameworkCore@10.0.1
 - pkg:nuget/Weasel.EntityFrameworkCore@8.11.0
 - pkg:nuget/Weasel.EntityFrameworkCore@8.11.1
 - pkg:nuget/Weasel.EntityFrameworkCore@8.11.2
@@ -21,3 +22,4 @@
 - pkg:nuget/Weasel.EntityFrameworkCore@9.46.0
 - pkg:nuget/Weasel.EntityFrameworkCore@9.46.1
 - pkg:nuget/Weasel.EntityFrameworkCore@9.48.0
+- pkg:nuget/Weasel.EntityFrameworkCore@9.51.3
