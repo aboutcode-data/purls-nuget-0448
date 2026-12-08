@@ -244,6 +244,8 @@
 - pkg:nuget/RavenDB.TestDriver@7.1.6-rc-71029
 - pkg:nuget/RavenDB.TestDriver@7.2.0-rc-72002
 - pkg:nuget/RavenDB.TestDriver@7.2.1-rc-72004
+- pkg:nuget/RavenDB.TestDriver@7.2.10
+- pkg:nuget/RavenDB.TestDriver@7.2.11-rc-72071
 - pkg:nuget/RavenDB.TestDriver@7.2.2-rc-72006
 - pkg:nuget/RavenDB.TestDriver@7.2.5-rc-72023
 - pkg:nuget/RavenDB.TestDriver@7.2.7
