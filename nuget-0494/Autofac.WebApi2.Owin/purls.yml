@@ -13,3 +13,4 @@
 - pkg:nuget/Autofac.WebApi2.Owin@6.1.0
 - pkg:nuget/Autofac.WebApi2.Owin@6.2.0
 - pkg:nuget/Autofac.WebApi2.Owin@6.2.1
+- pkg:nuget/Autofac.WebApi2.Owin@7.0.1
