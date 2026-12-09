@@ -1,6 +1,7 @@
 - pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.1003.0
 - pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.1004.0
 - pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.1009.0
+- pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.1011.0
 - pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.215.0
 - pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.215.0-alpha.351
 - pkg:nuget/VirtoCommerce.QuoteModule.Data.MySql@3.216.0
