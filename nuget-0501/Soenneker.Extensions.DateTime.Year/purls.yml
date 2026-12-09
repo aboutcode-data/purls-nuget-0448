@@ -10,6 +10,8 @@
 - pkg:nuget/Soenneker.Extensions.DateTime.Year@11.0.1402
 - pkg:nuget/Soenneker.Extensions.DateTime.Year@11.0.1406
 - pkg:nuget/Soenneker.Extensions.DateTime.Year@11.0.1409
+- pkg:nuget/Soenneker.Extensions.DateTime.Year@11.0.1412
+- pkg:nuget/Soenneker.Extensions.DateTime.Year@11.0.1413
 - pkg:nuget/Soenneker.Extensions.DateTime.Year@2.1.1
 - pkg:nuget/Soenneker.Extensions.DateTime.Year@2.1.10
 - pkg:nuget/Soenneker.Extensions.DateTime.Year@2.1.100
