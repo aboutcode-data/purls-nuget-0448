@@ -10,6 +10,8 @@
 - pkg:nuget/NSail.Storage.S3@0.1.1137
 - pkg:nuget/NSail.Storage.S3@0.1.1142
 - pkg:nuget/NSail.Storage.S3@0.1.1188
+- pkg:nuget/NSail.Storage.S3@0.1.1926
+- pkg:nuget/NSail.Storage.S3@0.1.1929
 - pkg:nuget/NSail.Storage.S3@0.1.404
 - pkg:nuget/NSail.Storage.S3@0.1.422
 - pkg:nuget/NSail.Storage.S3@0.1.442
