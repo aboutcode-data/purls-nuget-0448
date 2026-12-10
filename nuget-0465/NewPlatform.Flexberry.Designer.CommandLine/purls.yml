@@ -80,6 +80,7 @@
 - pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@3.0.0-beta37
 - pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@3.0.0-beta38
 - pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@3.0.0-beta43
+- pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@3.0.0-beta44
 - pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@4.0.0-beta01
 - pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@4.0.0-beta02
 - pkg:nuget/NewPlatform.Flexberry.Designer.CommandLine@4.0.0-beta03
