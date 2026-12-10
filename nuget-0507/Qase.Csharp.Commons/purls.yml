@@ -18,3 +18,5 @@
 - pkg:nuget/Qase.Csharp.Commons@1.1.26
 - pkg:nuget/Qase.Csharp.Commons@2.0.0
 - pkg:nuget/Qase.Csharp.Commons@2.1.0
+- pkg:nuget/Qase.Csharp.Commons@2.3.0
+- pkg:nuget/Qase.Csharp.Commons@2.5.0
