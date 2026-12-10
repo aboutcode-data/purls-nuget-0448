@@ -11,6 +11,8 @@
 - pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.1061
 - pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.1070
 - pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.1072
+- pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.1081
+- pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.1082
 - pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.987
 - pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.990
 - pkg:nuget/Soenneker.Telnyx.ClientUtil@11.0.991
