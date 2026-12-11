@@ -18,3 +18,7 @@
 - pkg:nuget/ANcpLua.NET.Sdk.Test@3.4.45
 - pkg:nuget/ANcpLua.NET.Sdk.Test@3.4.51
 - pkg:nuget/ANcpLua.NET.Sdk.Test@4.0.2
+- pkg:nuget/ANcpLua.NET.Sdk.Test@5.1.1
+- pkg:nuget/ANcpLua.NET.Sdk.Test@5.1.11
+- pkg:nuget/ANcpLua.NET.Sdk.Test@5.1.12
+- pkg:nuget/ANcpLua.NET.Sdk.Test@5.1.19
