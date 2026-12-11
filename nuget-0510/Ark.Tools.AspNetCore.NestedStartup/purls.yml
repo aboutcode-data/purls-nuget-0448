@@ -217,3 +217,4 @@
 - pkg:nuget/Ark.Tools.AspNetCore.NestedStartup@6.0.6
 - pkg:nuget/Ark.Tools.AspNetCore.NestedStartup@6.1.1
 - pkg:nuget/Ark.Tools.AspNetCore.NestedStartup@7.0.0-beta06
+- pkg:nuget/Ark.Tools.AspNetCore.NestedStartup@7.2.0
