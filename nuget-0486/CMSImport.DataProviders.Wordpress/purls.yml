@@ -26,6 +26,7 @@
 - pkg:nuget/CMSImport.DataProviders.Wordpress@13.2.0-beta0001
 - pkg:nuget/CMSImport.DataProviders.Wordpress@17.2.0
 - pkg:nuget/CMSImport.DataProviders.Wordpress@18.1.0
+- pkg:nuget/CMSImport.DataProviders.Wordpress@19.0.0
 - pkg:nuget/CMSImport.DataProviders.Wordpress@3.1.0
 - pkg:nuget/CMSImport.DataProviders.Wordpress@3.3.0
 - pkg:nuget/CMSImport.DataProviders.Wordpress@4.0.0
