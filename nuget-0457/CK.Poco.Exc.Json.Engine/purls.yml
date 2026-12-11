@@ -14,3 +14,4 @@
 - pkg:nuget/CK.Poco.Exc.Json.Engine@32.1.1
 - pkg:nuget/CK.Poco.Exc.Json.Engine@33.0.0
 - pkg:nuget/CK.Poco.Exc.Json.Engine@33.1.1
+- pkg:nuget/CK.Poco.Exc.Json.Engine@35.0.0
