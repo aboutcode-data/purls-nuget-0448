@@ -542,3 +542,4 @@
 - pkg:nuget/AWSSDK.InternetMonitor@4.0.2.23
 - pkg:nuget/AWSSDK.InternetMonitor@4.0.2.31
 - pkg:nuget/AWSSDK.InternetMonitor@4.0.3.5
+- pkg:nuget/AWSSDK.InternetMonitor@4.1.0.6
