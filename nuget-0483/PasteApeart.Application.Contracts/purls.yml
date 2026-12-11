@@ -2,5 +2,7 @@
 - pkg:nuget/PasteApeart.Application.Contracts@26.10.2
 - pkg:nuget/PasteApeart.Application.Contracts@26.10.6
 - pkg:nuget/PasteApeart.Application.Contracts@26.11.11
+- pkg:nuget/PasteApeart.Application.Contracts@26.12.5
+- pkg:nuget/PasteApeart.Application.Contracts@26.12.7
 - pkg:nuget/PasteApeart.Application.Contracts@26.9.11
 - pkg:nuget/PasteApeart.Application.Contracts@26.9.19
