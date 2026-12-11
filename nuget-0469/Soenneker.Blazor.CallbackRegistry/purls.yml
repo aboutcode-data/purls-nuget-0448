@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Blazor.CallbackRegistry@11.0.1273
 - pkg:nuget/Soenneker.Blazor.CallbackRegistry@11.0.1275
 - pkg:nuget/Soenneker.Blazor.CallbackRegistry@11.0.1282
+- pkg:nuget/Soenneker.Blazor.CallbackRegistry@11.0.1308
 - pkg:nuget/Soenneker.Blazor.CallbackRegistry@3.0.10
 - pkg:nuget/Soenneker.Blazor.CallbackRegistry@3.0.100
 - pkg:nuget/Soenneker.Blazor.CallbackRegistry@3.0.101
