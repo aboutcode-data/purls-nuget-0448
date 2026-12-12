@@ -1,4 +1,5 @@
 - pkg:nuget/AMT.Extensions.Logging@10.0.1
+- pkg:nuget/AMT.Extensions.Logging@10.0.2-r
 - pkg:nuget/AMT.Extensions.Logging@2.0.0
 - pkg:nuget/AMT.Extensions.Logging@2.2.0
 - pkg:nuget/AMT.Extensions.Logging@3.0.0
