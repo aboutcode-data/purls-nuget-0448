@@ -656,5 +656,6 @@
 - pkg:nuget/Pulumi.DigitalOcean@4.85.0-alpha.1793371204
 - pkg:nuget/Pulumi.DigitalOcean@4.86.0-alpha.1794549452
 - pkg:nuget/Pulumi.DigitalOcean@4.87.0-alpha.1796796021
+- pkg:nuget/Pulumi.DigitalOcean@4.88.0-alpha.1797002976
 - pkg:nuget/Pulumi.DigitalOcean@4.9.0
 - pkg:nuget/Pulumi.DigitalOcean@4.9.0-alpha.1637244514%2Bfdf90a86
