@@ -643,6 +643,7 @@
 - pkg:nuget/Pulumi.Cloudflare@6.25.0
 - pkg:nuget/Pulumi.Cloudflare@6.25.0-alpha.1795070434
 - pkg:nuget/Pulumi.Cloudflare@6.25.0-alpha.1796170796
+- pkg:nuget/Pulumi.Cloudflare@6.26.0-alpha.1797007407
 - pkg:nuget/Pulumi.Cloudflare@6.3.0
 - pkg:nuget/Pulumi.Cloudflare@6.3.0-alpha.1748954060
 - pkg:nuget/Pulumi.Cloudflare@6.3.0-alpha.1748966366
