@@ -67,4 +67,7 @@
 - pkg:nuget/Cratis.Screenplay.Mcp@7.10.0
 - pkg:nuget/Cratis.Screenplay.Mcp@7.12.1
 - pkg:nuget/Cratis.Screenplay.Mcp@7.12.2
+- pkg:nuget/Cratis.Screenplay.Mcp@7.17.1
+- pkg:nuget/Cratis.Screenplay.Mcp@7.17.4
+- pkg:nuget/Cratis.Screenplay.Mcp@7.17.7
 - pkg:nuget/Cratis.Screenplay.Mcp@7.5.0
