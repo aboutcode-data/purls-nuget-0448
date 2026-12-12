@@ -7,5 +7,8 @@
 - pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.141-preview
 - pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.146-preview
 - pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.147-preview
+- pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.149-preview
+- pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.150-preview
+- pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.151-preview
 - pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.89-preview
 - pkg:nuget/DotNetAgentSurface.AspNetCore@0.1.90-preview
