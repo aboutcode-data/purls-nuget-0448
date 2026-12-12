@@ -6,3 +6,4 @@
 - pkg:nuget/Taba.Pulumi@0.3.18-rc.3
 - pkg:nuget/Taba.Pulumi@0.3.22-rc.1
 - pkg:nuget/Taba.Pulumi@0.3.24-rc.1
+- pkg:nuget/Taba.Pulumi@0.3.31
