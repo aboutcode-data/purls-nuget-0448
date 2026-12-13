@@ -284,6 +284,7 @@
 - pkg:nuget/Soenneker.Blazor.Utils.Session@11.0.2882
 - pkg:nuget/Soenneker.Blazor.Utils.Session@11.0.2889
 - pkg:nuget/Soenneker.Blazor.Utils.Session@11.0.2895
+- pkg:nuget/Soenneker.Blazor.Utils.Session@11.0.2903
 - pkg:nuget/Soenneker.Blazor.Utils.Session@2.0.1
 - pkg:nuget/Soenneker.Blazor.Utils.Session@2.0.2
 - pkg:nuget/Soenneker.Blazor.Utils.Session@2.0.278
