@@ -29,6 +29,7 @@
 - pkg:nuget/Serilog.Extensions.Logging@1.4.1-dev-10147
 - pkg:nuget/Serilog.Extensions.Logging@1.4.1-dev-10152
 - pkg:nuget/Serilog.Extensions.Logging@1.4.1-dev-10155
+- pkg:nuget/Serilog.Extensions.Logging@11.0.2-dev-02524
 - pkg:nuget/Serilog.Extensions.Logging@2.0.0
 - pkg:nuget/Serilog.Extensions.Logging@2.0.0-dev-10164
 - pkg:nuget/Serilog.Extensions.Logging@2.0.0-dev-10169
