@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@11.0.729
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@11.0.734
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@11.0.736
+- pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@11.0.748
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@3.0.1
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi@3.0.100
