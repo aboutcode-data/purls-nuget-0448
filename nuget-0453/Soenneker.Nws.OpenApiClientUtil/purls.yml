@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.Nws.OpenApiClientUtil@11.0.248
 - pkg:nuget/Soenneker.Nws.OpenApiClientUtil@11.0.253
 - pkg:nuget/Soenneker.Nws.OpenApiClientUtil@11.0.258
+- pkg:nuget/Soenneker.Nws.OpenApiClientUtil@11.0.274
+- pkg:nuget/Soenneker.Nws.OpenApiClientUtil@11.0.275
 - pkg:nuget/Soenneker.Nws.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Nws.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.Nws.OpenApiClientUtil@4.0.102
