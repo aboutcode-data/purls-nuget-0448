@@ -57,3 +57,4 @@
 - pkg:nuget/BccCode.PubSub.Contracts@0.0.718
 - pkg:nuget/BccCode.PubSub.Contracts@1.0.54
 - pkg:nuget/BccCode.PubSub.Contracts@1.0.55
+- pkg:nuget/BccCode.PubSub.Contracts@1.0.71
