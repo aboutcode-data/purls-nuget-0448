@@ -43,7 +43,9 @@
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.14
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.145
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.146
+- pkg:nuget/StockSharp.Algo.Strategies@5.0.149
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.15
+- pkg:nuget/StockSharp.Algo.Strategies@5.0.150
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.16
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.17
 - pkg:nuget/StockSharp.Algo.Strategies@5.0.18
