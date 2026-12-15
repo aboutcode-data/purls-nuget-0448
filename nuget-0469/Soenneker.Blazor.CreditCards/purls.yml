@@ -36,6 +36,8 @@
 - pkg:nuget/Soenneker.Blazor.CreditCards@11.0.840
 - pkg:nuget/Soenneker.Blazor.CreditCards@11.0.854
 - pkg:nuget/Soenneker.Blazor.CreditCards@11.0.857
+- pkg:nuget/Soenneker.Blazor.CreditCards@11.0.865
+- pkg:nuget/Soenneker.Blazor.CreditCards@11.0.868
 - pkg:nuget/Soenneker.Blazor.CreditCards@3.0.1
 - pkg:nuget/Soenneker.Blazor.CreditCards@3.0.10
 - pkg:nuget/Soenneker.Blazor.CreditCards@3.0.100
