@@ -110,6 +110,7 @@
 - pkg:nuget/StockSharp.Server.Fix@5.0.193
 - pkg:nuget/StockSharp.Server.Fix@5.0.194
 - pkg:nuget/StockSharp.Server.Fix@5.0.195
+- pkg:nuget/StockSharp.Server.Fix@5.0.199
 - pkg:nuget/StockSharp.Server.Fix@5.0.2
 - pkg:nuget/StockSharp.Server.Fix@5.0.20
 - pkg:nuget/StockSharp.Server.Fix@5.0.21
