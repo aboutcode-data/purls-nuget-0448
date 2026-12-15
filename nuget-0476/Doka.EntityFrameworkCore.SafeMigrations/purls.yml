@@ -1,3 +1,4 @@
 - pkg:nuget/Doka.EntityFrameworkCore.SafeMigrations@10.1.2
 - pkg:nuget/Doka.EntityFrameworkCore.SafeMigrations@10.4.4
 - pkg:nuget/Doka.EntityFrameworkCore.SafeMigrations@10.6.0
+- pkg:nuget/Doka.EntityFrameworkCore.SafeMigrations@10.8.0
