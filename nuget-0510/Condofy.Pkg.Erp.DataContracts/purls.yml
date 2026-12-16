@@ -78,5 +78,6 @@
 - pkg:nuget/Condofy.Pkg.Erp.DataContracts@3.67.0
 - pkg:nuget/Condofy.Pkg.Erp.DataContracts@3.7.0
 - pkg:nuget/Condofy.Pkg.Erp.DataContracts@3.7.1
+- pkg:nuget/Condofy.Pkg.Erp.DataContracts@3.79.0
 - pkg:nuget/Condofy.Pkg.Erp.DataContracts@3.8.0
 - pkg:nuget/Condofy.Pkg.Erp.DataContracts@3.9.0
