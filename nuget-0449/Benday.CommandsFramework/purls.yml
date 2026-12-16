@@ -34,3 +34,4 @@
 - pkg:nuget/Benday.CommandsFramework@4.7.0
 - pkg:nuget/Benday.CommandsFramework@4.8.0
 - pkg:nuget/Benday.CommandsFramework@4.9.0
+- pkg:nuget/Benday.CommandsFramework@6.0.0
