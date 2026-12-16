@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Documents.Typed.Named@11.0.314
 - pkg:nuget/Soenneker.Documents.Typed.Named@11.0.317
 - pkg:nuget/Soenneker.Documents.Typed.Named@11.0.326
+- pkg:nuget/Soenneker.Documents.Typed.Named@11.0.332
+- pkg:nuget/Soenneker.Documents.Typed.Named@11.0.335
 - pkg:nuget/Soenneker.Documents.Typed.Named@3.0.1
 - pkg:nuget/Soenneker.Documents.Typed.Named@3.0.2
 - pkg:nuget/Soenneker.Documents.Typed.Named@3.0.3

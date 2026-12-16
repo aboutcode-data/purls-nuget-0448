@@ -7,6 +7,10 @@
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.189
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.190
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.194
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.210
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.215
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.216
+- pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@11.0.219
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@4.0.109
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@4.0.120
 - pkg:nuget/Soenneker.Extensions.DateTimeOffsets.Hours@4.0.126
