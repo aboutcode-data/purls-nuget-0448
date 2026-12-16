@@ -48,6 +48,7 @@
 - pkg:nuget/OCI.DotNetSDK.Networkfirewall@135.0.0
 - pkg:nuget/OCI.DotNetSDK.Networkfirewall@140.0.0
 - pkg:nuget/OCI.DotNetSDK.Networkfirewall@144.1.0
+- pkg:nuget/OCI.DotNetSDK.Networkfirewall@156.0.0
 - pkg:nuget/OCI.DotNetSDK.Networkfirewall@39.1.0
 - pkg:nuget/OCI.DotNetSDK.Networkfirewall@39.2.0
 - pkg:nuget/OCI.DotNetSDK.Networkfirewall@39.3.0
