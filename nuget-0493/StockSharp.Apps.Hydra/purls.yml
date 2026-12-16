@@ -74,5 +74,6 @@
 - pkg:nuget/StockSharp.Apps.Hydra@5.0.228
 - pkg:nuget/StockSharp.Apps.Hydra@5.0.229
 - pkg:nuget/StockSharp.Apps.Hydra@5.0.230
+- pkg:nuget/StockSharp.Apps.Hydra@5.0.234
 - pkg:nuget/StockSharp.Apps.Hydra@5.0.3
 - pkg:nuget/StockSharp.Apps.Hydra@5.0.4
