@@ -23,6 +23,7 @@
 - pkg:nuget/Soenneker.Blazor.Dayjs@11.0.381
 - pkg:nuget/Soenneker.Blazor.Dayjs@11.0.384
 - pkg:nuget/Soenneker.Blazor.Dayjs@11.0.385
+- pkg:nuget/Soenneker.Blazor.Dayjs@11.0.388
 - pkg:nuget/Soenneker.Blazor.Dayjs@4.0.103
 - pkg:nuget/Soenneker.Blazor.Dayjs@4.0.105
 - pkg:nuget/Soenneker.Blazor.Dayjs@4.0.113
