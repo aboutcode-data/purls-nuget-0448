@@ -1253,3 +1253,4 @@
 - pkg:nuget/AWSSDK.Budgets@4.0.9.8
 - pkg:nuget/AWSSDK.Budgets@4.0.9.9
 - pkg:nuget/AWSSDK.Budgets@4.1.1.3
+- pkg:nuget/AWSSDK.Budgets@4.1.100.1
