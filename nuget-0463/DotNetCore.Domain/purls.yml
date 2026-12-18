@@ -339,3 +339,4 @@
 - pkg:nuget/DotNetCore.Domain@20.27.0
 - pkg:nuget/DotNetCore.Domain@21.0.0
 - pkg:nuget/DotNetCore.Domain@21.1.0
+- pkg:nuget/DotNetCore.Domain@22.0.0
