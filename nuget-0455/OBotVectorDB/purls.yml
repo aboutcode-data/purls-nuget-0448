@@ -8,4 +8,7 @@
 - pkg:nuget/OBotVectorDB@26.12.1
 - pkg:nuget/OBotVectorDB@26.9.29
 - pkg:nuget/OBotVectorDB@27.0.1
+- pkg:nuget/OBotVectorDB@27.0.11
+- pkg:nuget/OBotVectorDB@27.0.12
+- pkg:nuget/OBotVectorDB@27.0.13
 - pkg:nuget/OBotVectorDB@27.0.3
