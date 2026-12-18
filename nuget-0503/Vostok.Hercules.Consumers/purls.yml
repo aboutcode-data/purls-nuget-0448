@@ -81,6 +81,7 @@
 - pkg:nuget/Vostok.Hercules.Consumers@1.0.1-pre000040
 - pkg:nuget/Vostok.Hercules.Consumers@1.0.2
 - pkg:nuget/Vostok.Hercules.Consumers@1.0.2-pre000042
+- pkg:nuget/Vostok.Hercules.Consumers@2.0.10-pre000038
 - pkg:nuget/Vostok.Hercules.Consumers@2.0.2
 - pkg:nuget/Vostok.Hercules.Consumers@2.0.2-pre000048
 - pkg:nuget/Vostok.Hercules.Consumers@2.0.2-pre000049
