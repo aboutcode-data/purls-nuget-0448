@@ -18,5 +18,8 @@
 - pkg:nuget/OBaseMySqlDB@26.9.21
 - pkg:nuget/OBaseMySqlDB@26.9.29
 - pkg:nuget/OBaseMySqlDB@27.0.1
+- pkg:nuget/OBaseMySqlDB@27.0.11
+- pkg:nuget/OBaseMySqlDB@27.0.12
+- pkg:nuget/OBaseMySqlDB@27.0.13
 - pkg:nuget/OBaseMySqlDB@27.0.3
 - pkg:nuget/OBaseMySqlDB@27.0.5
