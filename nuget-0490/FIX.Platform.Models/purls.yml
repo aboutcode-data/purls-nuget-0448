@@ -22,6 +22,8 @@
 - pkg:nuget/FIX.Platform.Models@1.14.169
 - pkg:nuget/FIX.Platform.Models@1.14.169-staging
 - pkg:nuget/FIX.Platform.Models@1.14.17-staging
+- pkg:nuget/FIX.Platform.Models@1.14.171
+- pkg:nuget/FIX.Platform.Models@1.14.171-staging
 - pkg:nuget/FIX.Platform.Models@1.14.31
 - pkg:nuget/FIX.Platform.Models@1.14.31-staging
 - pkg:nuget/FIX.Platform.Models@1.14.32
