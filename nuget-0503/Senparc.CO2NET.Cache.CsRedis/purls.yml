@@ -46,3 +46,4 @@
 - pkg:nuget/Senparc.CO2NET.Cache.CsRedis@2.2.0.1
 - pkg:nuget/Senparc.CO2NET.Cache.CsRedis@2.2.0.2
 - pkg:nuget/Senparc.CO2NET.Cache.CsRedis@2.3.0
+- pkg:nuget/Senparc.CO2NET.Cache.CsRedis@3.0.0
