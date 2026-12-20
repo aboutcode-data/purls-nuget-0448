@@ -36,3 +36,4 @@
 - pkg:nuget/EraTech.Payment.Payu.Domain@2.2.6
 - pkg:nuget/EraTech.Payment.Payu.Domain@2.4.1
 - pkg:nuget/EraTech.Payment.Payu.Domain@2.4.2
+- pkg:nuget/EraTech.Payment.Payu.Domain@2.4.3
