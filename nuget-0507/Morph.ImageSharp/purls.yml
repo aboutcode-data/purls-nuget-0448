@@ -12,3 +12,5 @@
 - pkg:nuget/Morph.ImageSharp@1.23.8
 - pkg:nuget/Morph.ImageSharp@1.33.1
 - pkg:nuget/Morph.ImageSharp@1.33.2
+- pkg:nuget/Morph.ImageSharp@1.42.0
+- pkg:nuget/Morph.ImageSharp@1.45.0
