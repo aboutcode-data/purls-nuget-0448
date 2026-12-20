@@ -7,6 +7,14 @@
 - pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.219
 - pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.222
 - pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.229
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.252
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.253
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.257
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.259
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.266
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.269
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.277
+- pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@11.0.282
 - pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@4.0.11
 - pkg:nuget/Soenneker.Sonarr.OpenApiClientUtil@4.0.117
