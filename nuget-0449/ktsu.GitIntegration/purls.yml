@@ -36,3 +36,4 @@
 - pkg:nuget/ktsu.GitIntegration@4.1.9
 - pkg:nuget/ktsu.GitIntegration@4.2.0
 - pkg:nuget/ktsu.GitIntegration@4.3.0
+- pkg:nuget/ktsu.GitIntegration@4.4.2
