@@ -13,6 +13,7 @@
 - pkg:nuget/DotNetAgentSurface.Hangfire@0.1.154-preview
 - pkg:nuget/DotNetAgentSurface.Hangfire@0.1.155-preview
 - pkg:nuget/DotNetAgentSurface.Hangfire@0.1.158-preview
+- pkg:nuget/DotNetAgentSurface.Hangfire@0.1.159-preview
 - pkg:nuget/DotNetAgentSurface.Hangfire@0.1.89-preview
 - pkg:nuget/DotNetAgentSurface.Hangfire@0.1.90-preview
 - pkg:nuget/DotNetAgentSurface.Hangfire@0.1.91-preview
