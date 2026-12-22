@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.OpenAI.Client.Chat@11.0.1423
 - pkg:nuget/Soenneker.OpenAI.Client.Chat@11.0.1424
 - pkg:nuget/Soenneker.OpenAI.Client.Chat@11.0.1426
+- pkg:nuget/Soenneker.OpenAI.Client.Chat@11.0.1432
 - pkg:nuget/Soenneker.OpenAI.Client.Chat@2.1.1
 - pkg:nuget/Soenneker.OpenAI.Client.Chat@2.1.10
 - pkg:nuget/Soenneker.OpenAI.Client.Chat@2.1.100
