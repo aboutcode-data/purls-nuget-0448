@@ -8,3 +8,4 @@
 - pkg:nuget/Fdw.Data.RowSources.Json@1.5.3
 - pkg:nuget/Fdw.Data.RowSources.Json@1.5.5
 - pkg:nuget/Fdw.Data.RowSources.Json@1.5.8
+- pkg:nuget/Fdw.Data.RowSources.Json@1.9.0
