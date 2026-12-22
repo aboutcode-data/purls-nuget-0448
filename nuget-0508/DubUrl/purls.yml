@@ -487,3 +487,4 @@
 - pkg:nuget/DubUrl@0.9.7
 - pkg:nuget/DubUrl@0.9.8
 - pkg:nuget/DubUrl@0.9.9
+- pkg:nuget/DubUrl@0.90.0
