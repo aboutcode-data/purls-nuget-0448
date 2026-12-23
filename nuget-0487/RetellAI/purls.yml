@@ -23,6 +23,8 @@
 - pkg:nuget/RetellAI@1.0.1-dev.120
 - pkg:nuget/RetellAI@1.0.1-dev.129
 - pkg:nuget/RetellAI@1.0.1-dev.131
+- pkg:nuget/RetellAI@1.0.1-dev.132
+- pkg:nuget/RetellAI@1.0.1-dev.134
 - pkg:nuget/RetellAI@1.0.1-dev.37
 - pkg:nuget/RetellAI@1.0.1-dev.46
 - pkg:nuget/RetellAI@1.0.1-dev.53
