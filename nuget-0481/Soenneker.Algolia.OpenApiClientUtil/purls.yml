@@ -21,6 +21,9 @@
 - pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@11.0.298
 - pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@11.0.303
 - pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@11.0.307
+- pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@11.0.315
+- pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@11.0.317
+- pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@11.0.319
 - pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@4.0.109
 - pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@4.0.110
 - pkg:nuget/Soenneker.Algolia.OpenApiClientUtil@4.0.114
