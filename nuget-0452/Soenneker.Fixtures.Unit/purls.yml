@@ -113,6 +113,8 @@
 - pkg:nuget/Soenneker.Fixtures.Unit@11.0.861
 - pkg:nuget/Soenneker.Fixtures.Unit@11.0.864
 - pkg:nuget/Soenneker.Fixtures.Unit@11.0.871
+- pkg:nuget/Soenneker.Fixtures.Unit@11.0.875
+- pkg:nuget/Soenneker.Fixtures.Unit@11.0.876
 - pkg:nuget/Soenneker.Fixtures.Unit@2.0.1
 - pkg:nuget/Soenneker.Fixtures.Unit@2.0.2
 - pkg:nuget/Soenneker.Fixtures.Unit@2.0.3
