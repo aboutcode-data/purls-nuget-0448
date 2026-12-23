@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.DropboxSign.HttpClients@11.0.210
 - pkg:nuget/Soenneker.DropboxSign.HttpClients@11.0.211
 - pkg:nuget/Soenneker.DropboxSign.HttpClients@11.0.213
+- pkg:nuget/Soenneker.DropboxSign.HttpClients@11.0.223
+- pkg:nuget/Soenneker.DropboxSign.HttpClients@11.0.225
 - pkg:nuget/Soenneker.DropboxSign.HttpClients@4.0.108
 - pkg:nuget/Soenneker.DropboxSign.HttpClients@4.0.109
 - pkg:nuget/Soenneker.DropboxSign.HttpClients@4.0.118
