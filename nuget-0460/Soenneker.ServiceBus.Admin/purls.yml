@@ -147,6 +147,7 @@
 - pkg:nuget/Soenneker.ServiceBus.Admin@11.0.1760
 - pkg:nuget/Soenneker.ServiceBus.Admin@11.0.1763
 - pkg:nuget/Soenneker.ServiceBus.Admin@11.0.1764
+- pkg:nuget/Soenneker.ServiceBus.Admin@11.0.1772
 - pkg:nuget/Soenneker.ServiceBus.Admin@2.0.1
 - pkg:nuget/Soenneker.ServiceBus.Admin@2.0.142
 - pkg:nuget/Soenneker.ServiceBus.Admin@2.0.143
