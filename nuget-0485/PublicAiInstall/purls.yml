@@ -21,3 +21,4 @@
 - pkg:nuget/PublicAiInstall@0.0.179
 - pkg:nuget/PublicAiInstall@0.0.180
 - pkg:nuget/PublicAiInstall@0.0.181
+- pkg:nuget/PublicAiInstall@1.0.59
