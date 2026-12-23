@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.SemanticKernel.Cache@11.0.936
 - pkg:nuget/Soenneker.SemanticKernel.Cache@11.0.944
 - pkg:nuget/Soenneker.SemanticKernel.Cache@11.0.950
+- pkg:nuget/Soenneker.SemanticKernel.Cache@11.0.957
 - pkg:nuget/Soenneker.SemanticKernel.Cache@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Cache@3.0.100
 - pkg:nuget/Soenneker.SemanticKernel.Cache@3.0.101
