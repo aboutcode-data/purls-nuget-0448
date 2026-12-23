@@ -49,6 +49,7 @@
 - pkg:nuget/OCI.DotNetSDK.Apmtraces@149.0.0
 - pkg:nuget/OCI.DotNetSDK.Apmtraces@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Apmtraces@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Apmtraces@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Apmtraces@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Apmtraces@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Apmtraces@17.1.0
