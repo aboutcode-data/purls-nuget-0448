@@ -8,6 +8,10 @@
 - pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.269
 - pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.280
 - pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.309
+- pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.313
+- pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.314
+- pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.316
+- pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@11.0.322
 - pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@4.0.104
 - pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Fastly.OpenApiClientUtil@4.0.118
