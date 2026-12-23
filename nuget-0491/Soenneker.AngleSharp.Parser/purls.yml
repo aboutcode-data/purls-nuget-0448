@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.AngleSharp.Parser@11.0.152
 - pkg:nuget/Soenneker.AngleSharp.Parser@11.0.165
 - pkg:nuget/Soenneker.AngleSharp.Parser@11.0.175
+- pkg:nuget/Soenneker.AngleSharp.Parser@11.0.178
 - pkg:nuget/Soenneker.AngleSharp.Parser@4.0.1
 - pkg:nuget/Soenneker.AngleSharp.Parser@4.0.100
 - pkg:nuget/Soenneker.AngleSharp.Parser@4.0.113
