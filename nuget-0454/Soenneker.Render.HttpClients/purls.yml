@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Render.HttpClients@11.0.211
 - pkg:nuget/Soenneker.Render.HttpClients@11.0.215
 - pkg:nuget/Soenneker.Render.HttpClients@11.0.218
+- pkg:nuget/Soenneker.Render.HttpClients@11.0.220
+- pkg:nuget/Soenneker.Render.HttpClients@11.0.230
 - pkg:nuget/Soenneker.Render.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Render.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Render.HttpClients@4.0.109
