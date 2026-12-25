@@ -2071,6 +2071,8 @@
 - pkg:nuget/FunFair.BuildCheck@474.2.24.3076-main
 - pkg:nuget/FunFair.BuildCheck@474.2.24.3078-main
 - pkg:nuget/FunFair.BuildCheck@474.2.24.3085-aot-native-aot
+- pkg:nuget/FunFair.BuildCheck@474.2.25.3150-main
+- pkg:nuget/FunFair.BuildCheck@474.2.25.3151-main
 - pkg:nuget/FunFair.BuildCheck@474.2.4.2013-main
 - pkg:nuget/FunFair.BuildCheck@474.2.4.2014-main
 - pkg:nuget/FunFair.BuildCheck@474.2.4.2034-main
