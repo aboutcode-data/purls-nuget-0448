@@ -109,6 +109,7 @@
 - pkg:nuget/Sufficit.Client@1.26.1121.1502
 - pkg:nuget/Sufficit.Client@1.26.1201.1502
 - pkg:nuget/Sufficit.Client@1.26.1222.205
+- pkg:nuget/Sufficit.Client@1.26.1224.1355
 - pkg:nuget/Sufficit.Client@1.26.212.414
 - pkg:nuget/Sufficit.Client@1.26.327.1300
 - pkg:nuget/Sufficit.Client@1.26.327.2020
