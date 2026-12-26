@@ -6,6 +6,7 @@
 - pkg:nuget/PsBash.Transpiler@0.13.0
 - pkg:nuget/PsBash.Transpiler@0.14.4
 - pkg:nuget/PsBash.Transpiler@0.15.13
+- pkg:nuget/PsBash.Transpiler@0.15.15
 - pkg:nuget/PsBash.Transpiler@0.15.3
 - pkg:nuget/PsBash.Transpiler@0.15.7
 - pkg:nuget/PsBash.Transpiler@0.15.8
