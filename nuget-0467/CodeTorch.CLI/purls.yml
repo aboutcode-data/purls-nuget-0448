@@ -52,6 +52,7 @@
 - pkg:nuget/CodeTorch.CLI@7.1.436
 - pkg:nuget/CodeTorch.CLI@7.1.447
 - pkg:nuget/CodeTorch.CLI@7.1.453
+- pkg:nuget/CodeTorch.CLI@7.1.462
 - pkg:nuget/CodeTorch.CLI@7.1.50
 - pkg:nuget/CodeTorch.CLI@7.1.59
 - pkg:nuget/CodeTorch.CLI@7.1.60
