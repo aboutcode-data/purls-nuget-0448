@@ -1,3 +1,11 @@
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.217
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.219
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.222
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.227
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.231
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.238
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.260
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@11.0.264
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.110
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.123
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.130
@@ -6,6 +14,9 @@
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.155
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.16
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.166
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.172
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.182
+- pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.191
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.21
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.23
 - pkg:nuget/Soenneker.Maf.Pool.Mistral@4.0.28
