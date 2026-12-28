@@ -1,1 +1,7 @@
 - pkg:nuget/APF.Core.Clean.ApiGateway@1.0.0-Beta-08
+- pkg:nuget/APF.Core.Clean.ApiGateway@10.0.0.4
+- pkg:nuget/APF.Core.Clean.ApiGateway@10.0.0.8
+- pkg:nuget/APF.Core.Clean.ApiGateway@10.0.0.9
+- pkg:nuget/APF.Core.Clean.ApiGateway@8.0.0.7-Beat-1
+- pkg:nuget/APF.Core.Clean.ApiGateway@8.0.0.7-Beta-6
+- pkg:nuget/APF.Core.Clean.ApiGateway@8.0.0.8-Beta-2
