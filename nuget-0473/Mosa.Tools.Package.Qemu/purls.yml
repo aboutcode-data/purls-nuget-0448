@@ -99,3 +99,5 @@
 - pkg:nuget/Mosa.Tools.Package.Qemu@2.6.2.2096
 - pkg:nuget/Mosa.Tools.Package.Qemu@2.6.2.2203
 - pkg:nuget/Mosa.Tools.Package.Qemu@2.6.2.2211
+- pkg:nuget/Mosa.Tools.Package.Qemu@2.6.2.2265
+- pkg:nuget/Mosa.Tools.Package.Qemu@2.6.2.2279
