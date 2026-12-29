@@ -1,1 +1,2 @@
 - pkg:nuget/Tamp.Conformance.OpenAiCompatible@0.4.0
+- pkg:nuget/Tamp.Conformance.OpenAiCompatible@0.6.2
