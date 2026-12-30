@@ -233,3 +233,4 @@
 - pkg:nuget/Pulumi.AwsApiGateway@3.1.0-alpha.1797830949
 - pkg:nuget/Pulumi.AwsApiGateway@3.1.0-alpha.1798140785
 - pkg:nuget/Pulumi.AwsApiGateway@3.1.0-alpha.1798141333
+- pkg:nuget/Pulumi.AwsApiGateway@3.1.0-alpha.1798598296
