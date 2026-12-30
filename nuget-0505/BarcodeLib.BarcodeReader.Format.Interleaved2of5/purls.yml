@@ -27,4 +27,5 @@
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.Interleaved2of5@7.0.0.66
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.Interleaved2of5@7.0.0.7
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.Interleaved2of5@7.0.0.8
+- pkg:nuget/BarcodeLib.BarcodeReader.Format.Interleaved2of5@7.0.0.86
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.Interleaved2of5@7.0.0.9
