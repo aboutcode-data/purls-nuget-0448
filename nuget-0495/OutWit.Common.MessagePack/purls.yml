@@ -5,3 +5,4 @@
 - pkg:nuget/OutWit.Common.MessagePack@1.1.0
 - pkg:nuget/OutWit.Common.MessagePack@1.1.1
 - pkg:nuget/OutWit.Common.MessagePack@1.1.2
+- pkg:nuget/OutWit.Common.MessagePack@2.0.3
