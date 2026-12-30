@@ -24,6 +24,7 @@
 - pkg:nuget/Soenneker.GraphQl.Schema.Download@11.0.268
 - pkg:nuget/Soenneker.GraphQl.Schema.Download@11.0.272
 - pkg:nuget/Soenneker.GraphQl.Schema.Download@11.0.273
+- pkg:nuget/Soenneker.GraphQl.Schema.Download@11.0.277
 - pkg:nuget/Soenneker.GraphQl.Schema.Download@4.0.115
 - pkg:nuget/Soenneker.GraphQl.Schema.Download@4.0.118
 - pkg:nuget/Soenneker.GraphQl.Schema.Download@4.0.120
