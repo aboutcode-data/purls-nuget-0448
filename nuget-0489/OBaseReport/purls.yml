@@ -54,6 +54,9 @@
 - pkg:nuget/OBaseReport@27.0.13
 - pkg:nuget/OBaseReport@27.0.22
 - pkg:nuget/OBaseReport@27.0.3
+- pkg:nuget/OBaseReport@27.0.33
+- pkg:nuget/OBaseReport@27.0.35
+- pkg:nuget/OBaseReport@27.0.37
 - pkg:nuget/OBaseReport@27.0.5
 - pkg:nuget/OBaseReport@27.0.6
 - pkg:nuget/OBaseReport@3.0.0
