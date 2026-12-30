@@ -30,6 +30,12 @@
 - pkg:nuget/ghul.repl.host@12.0.0
 - pkg:nuget/ghul.repl.host@12.1.0
 - pkg:nuget/ghul.repl.host@12.3.2
+- pkg:nuget/ghul.repl.host@13.1.1
+- pkg:nuget/ghul.repl.host@13.11.0
+- pkg:nuget/ghul.repl.host@13.12.0
+- pkg:nuget/ghul.repl.host@13.13.0
+- pkg:nuget/ghul.repl.host@13.13.1
+- pkg:nuget/ghul.repl.host@13.8.0
 - pkg:nuget/ghul.repl.host@3.0.1
 - pkg:nuget/ghul.repl.host@3.1.0
 - pkg:nuget/ghul.repl.host@9.1.1
