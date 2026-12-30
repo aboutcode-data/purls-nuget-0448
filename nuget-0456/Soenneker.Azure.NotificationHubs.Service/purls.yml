@@ -12,6 +12,7 @@
 - pkg:nuget/Soenneker.Azure.NotificationHubs.Service@11.0.143
 - pkg:nuget/Soenneker.Azure.NotificationHubs.Service@11.0.145
 - pkg:nuget/Soenneker.Azure.NotificationHubs.Service@11.0.149
+- pkg:nuget/Soenneker.Azure.NotificationHubs.Service@11.0.153
 - pkg:nuget/Soenneker.Azure.NotificationHubs.Service@4.0.18
 - pkg:nuget/Soenneker.Azure.NotificationHubs.Service@4.0.23
 - pkg:nuget/Soenneker.Azure.NotificationHubs.Service@4.0.24
