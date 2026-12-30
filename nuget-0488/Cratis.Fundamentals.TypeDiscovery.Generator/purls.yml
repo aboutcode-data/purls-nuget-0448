@@ -13,5 +13,7 @@
 - pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.35.0
 - pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.35.1
 - pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.37.0
+- pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.40.0
+- pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.41.2
 - pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.9.5
 - pkg:nuget/Cratis.Fundamentals.TypeDiscovery.Generator@7.9.6
