@@ -63,5 +63,6 @@
 - pkg:nuget/Kronikol.AssertionTracking@5.35.2
 - pkg:nuget/Kronikol.AssertionTracking@5.36.5
 - pkg:nuget/Kronikol.AssertionTracking@5.4.2
+- pkg:nuget/Kronikol.AssertionTracking@5.43.0
 - pkg:nuget/Kronikol.AssertionTracking@5.6.0
 - pkg:nuget/Kronikol.AssertionTracking@5.7.3
