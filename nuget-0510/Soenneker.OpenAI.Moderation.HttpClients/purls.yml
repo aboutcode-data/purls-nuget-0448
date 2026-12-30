@@ -15,6 +15,8 @@
 - pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.159
 - pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.162
 - pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.169
+- pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.170
+- pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.175
 - pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.89
 - pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.95
 - pkg:nuget/Soenneker.OpenAI.Moderation.HttpClients@11.0.99
