@@ -147,6 +147,7 @@
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.277.0
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.280.2
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.281.0
+- pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.281.2
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.29.3
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.34.2
 - pkg:nuget/Cratis.Chronicle.XUnit.Integration@19.35.0
