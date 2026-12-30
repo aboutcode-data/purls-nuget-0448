@@ -4,6 +4,7 @@
 - pkg:nuget/Cratis.Stage.Extensions@5.29.1
 - pkg:nuget/Cratis.Stage.Extensions@6.10.0
 - pkg:nuget/Cratis.Stage.Extensions@6.10.1
+- pkg:nuget/Cratis.Stage.Extensions@6.105.4
 - pkg:nuget/Cratis.Stage.Extensions@6.2.7
 - pkg:nuget/Cratis.Stage.Extensions@6.21.0
 - pkg:nuget/Cratis.Stage.Extensions@6.23.1
@@ -28,3 +29,7 @@
 - pkg:nuget/Cratis.Stage.Extensions@6.8.0
 - pkg:nuget/Cratis.Stage.Extensions@6.83.1
 - pkg:nuget/Cratis.Stage.Extensions@6.90.0
+- pkg:nuget/Cratis.Stage.Extensions@6.93.0
+- pkg:nuget/Cratis.Stage.Extensions@6.95.0
+- pkg:nuget/Cratis.Stage.Extensions@6.96.2
+- pkg:nuget/Cratis.Stage.Extensions@6.97.0
