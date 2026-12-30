@@ -1350,4 +1350,5 @@
 - pkg:nuget/MassTransit.ActiveMQ@9.3.1-develop.247
 - pkg:nuget/MassTransit.ActiveMQ@9.3.1-develop.248
 - pkg:nuget/MassTransit.ActiveMQ@9.3.1-develop.249
+- pkg:nuget/MassTransit.ActiveMQ@9.3.2
 - pkg:nuget/MassTransit.ActiveMQ@9.3.2-develop.263
