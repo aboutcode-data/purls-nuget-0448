@@ -84,3 +84,4 @@
 - pkg:nuget/nanoFramework.System.Math@1.5.8
 - pkg:nuget/nanoFramework.System.Math@1.5.86
 - pkg:nuget/nanoFramework.System.Math@1.5.90
+- pkg:nuget/nanoFramework.System.Math@2.0.0-preview.49
