@@ -43,3 +43,4 @@
 - pkg:nuget/Spiderly.Shared@20.2.0
 - pkg:nuget/Spiderly.Shared@20.6.0
 - pkg:nuget/Spiderly.Shared@20.8.3
+- pkg:nuget/Spiderly.Shared@21.0.14
