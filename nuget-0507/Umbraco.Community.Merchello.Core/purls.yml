@@ -16,6 +16,12 @@
 - pkg:nuget/Umbraco.Community.Merchello.Core@2.14.0
 - pkg:nuget/Umbraco.Community.Merchello.Core@2.14.1
 - pkg:nuget/Umbraco.Community.Merchello.Core@2.15.0
+- pkg:nuget/Umbraco.Community.Merchello.Core@2.17.1
+- pkg:nuget/Umbraco.Community.Merchello.Core@2.17.2
 - pkg:nuget/Umbraco.Community.Merchello.Core@3.1.1
 - pkg:nuget/Umbraco.Community.Merchello.Core@3.14.0
+- pkg:nuget/Umbraco.Community.Merchello.Core@3.17.1
+- pkg:nuget/Umbraco.Community.Merchello.Core@3.17.2
 - pkg:nuget/Umbraco.Community.Merchello.Core@4.14.0
+- pkg:nuget/Umbraco.Community.Merchello.Core@4.17.1
+- pkg:nuget/Umbraco.Community.Merchello.Core@4.17.2
