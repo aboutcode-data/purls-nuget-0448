@@ -75,3 +75,4 @@
 - pkg:nuget/Senparc.Ncf.Database@0.7.3-beta6
 - pkg:nuget/Senparc.Ncf.Database@0.8.0-beta6
 - pkg:nuget/Senparc.Ncf.Database@0.9.1-beta6
+- pkg:nuget/Senparc.Ncf.Database@1.0.2-preview.3
