@@ -34,6 +34,7 @@
 - pkg:nuget/G4.Api@2026.11.10.67
 - pkg:nuget/G4.Api@2026.11.15.69
 - pkg:nuget/G4.Api@2026.11.9.66
+- pkg:nuget/G4.Api@2026.12.30.84
 - pkg:nuget/G4.Api@2026.4.22.44
 - pkg:nuget/G4.Api@2026.4.30.45
 - pkg:nuget/G4.Api@2026.6.16.46
