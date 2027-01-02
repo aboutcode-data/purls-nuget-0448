@@ -11,5 +11,6 @@
 - pkg:nuget/RESPite.Benchmark@3.2.0
 - pkg:nuget/RESPite.Benchmark@3.4.0
 - pkg:nuget/RESPite.Benchmark@3.6.0
+- pkg:nuget/RESPite.Benchmark@4.0.0-rc3
 - pkg:nuget/RESPite.Benchmark@4.0.127-alpha
 - pkg:nuget/RESPite.Benchmark@4.0.165-alpha
