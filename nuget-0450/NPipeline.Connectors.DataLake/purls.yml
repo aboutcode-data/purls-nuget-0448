@@ -12,3 +12,4 @@
 - pkg:nuget/NPipeline.Connectors.DataLake@0.55.0
 - pkg:nuget/NPipeline.Connectors.DataLake@0.66.0
 - pkg:nuget/NPipeline.Connectors.DataLake@0.70.0
+- pkg:nuget/NPipeline.Connectors.DataLake@0.71.0
